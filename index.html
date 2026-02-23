@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meine IT-Website</title>
+
+    <!-- Schriftarten -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Roboto+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Leidenschaft für Informationstechnologie</h1>
+</header>
+
+<section id="about">
+    <h2>Über mich</h2>
+    <p>Seit meiner Kindheit habe ich großes Interesse an Informationstechnologie. Schon als Kind habe ich meine Lieblingsfilme und Cartoons online oder heruntergeladen angeschaut und dabei erkannt, wie Technologie Wohlstand und Komfort schaffen kann.</p>
+    <p>Meine größten Stärken sind das Kreieren, Problemlösen und der Umgang mit komplexen Aufgaben sowie Datensicherheit, um Kunden zu unterstützen.</p>
+    <p>In der Schule habe ich meinen Mitschülern bei Programmen wie PowerPoint, Word und Excel geholfen, Probleme zu vermeiden. Das hat mir gezeigt, dass meine Zukunft im IT-Bereich liegt.</p>
+    <p>Wenn ich auf ein Problem stoße, das ich nicht sofort lösen kann, recherchiere ich, schaue Tutorials und finde eine Lösung selbstständig.</p>
+</section>
+
+<section id="skills">
+    <h2>Fähigkeiten & Dashboard</h2>
+    <div class="dashboard">
+        <div class="box" data-text="Ich liebe es, komplexe Probleme zu lösen und neue Programme zu erstellen.">
+            <span>Problemlösung</span>
+        </div>
+        <div class="box" data-text="Datensicherheit und Kundenunterstützung geben mir ein wertvolles Gefühl.">
+            <span>Datensicherheit</span>
+        </div>
+        <div class="box" data-text="Ich bin ideenreich, setze Projekte um und teile Aufgaben effektiv auf.">
+            <span>Ideen & Umsetzung</span>
+        </div>
+        <div class="box" data-text="Schnelles Lernen, Recherche und Tutorials helfen mir Probleme zu lösen.">
+            <span>Lernen & Recherche</span>
+        </div>
+    </div>
+</section>
+
+<section id="goals">
+    <h2>Ziele & Zukunft</h2>
+    <p>Nach der Ausbildung möchte ich meine Weiterbildung (Weiterbildung / Weiterbildung) fortsetzen und ein nützlicher Experte für Gesellschaft und Unternehmen werden. Ich hoffe, alle Lernphasen und den Arbeitsstart im Unternehmen stabil und kontinuierlich zu erleben.</p>
+    <p>Ich habe Hoffnung auf eine glänzende Zukunft und arbeite hart, um Erfolg, Fortschritt und gute Tage zu erreichen.</p>
+</section>
+
+<footer>
+    <p>Gilan, Iran | Deutschland gibt mir Sicherheit und Zugehörigkeit</p>
+
+    
+</footer>
+
+<!-- Popup -->
+<div class="popup" id="popup">
+    <p id="popup-text"></p>
+    <button onclick="closePopup()">Schließen</button>
+</div>
+
+<script>
+    const boxes = document.querySelectorAll('.box');
+    const popup = document.getElementById('popup');
+    const popupText = document.getElementById('popup-text');
+
+    boxes.forEach(box => {
+        box.addEventListener('click', () => {
+            popupText.textContent = box.getAttribute('data-text');
+            popup.style.display = 'block';
+        });
+    });
+
+    function closePopup() {
+        popup.style.display = 'none';
+    }
+</script>
+
+</body>
+</html>

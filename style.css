@@ -1,0 +1,163 @@
+/* Grund-Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Roboto Mono', monospace;
+    color: #ffffff;
+    background: linear-gradient(120deg, #0f0c29, #302b63, #24243e);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* Galaxie-Hintergrund */
+body::before {
+    content: "";
+    position: fixed;
+    top:0; left:0;
+    width:100%; height:100%;
+    background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1470&q=80') no-repeat center center/cover;
+    opacity:0.3;
+    z-index:-1;
+}
+
+header {
+    text-align: center;
+    padding: 50px 20px;
+    background: rgba(0,0,0,0.5);
+}
+
+header h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 3em;
+    color: #00ffe7;
+    text-shadow: 0 0 10px #00ffe7, 0 0 20px #00ffe7;
+}
+
+section {
+    padding: 50px 20px;
+}
+
+h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2em;
+    color: #ff6ec7;
+    margin-bottom: 20px;
+    text-align: center;
+    text-shadow: 0 0 5px #ff6ec7;
+}
+
+/* Über mich */
+#about p {
+    max-width: 800px;
+    margin: 10px auto;
+    line-height: 1.6;
+    font-size: 1.1em;
+}
+
+/* Dashboard-Boxen */
+.dashboard {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.box {
+    background: rgba(255,255,255,0.05);
+    border: 2px solid #00ffe7;
+    border-radius: 15px;
+    width: 200px;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.box:hover {
+    background: rgba(0, 255, 231, 0.2);
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #00ffe7;
+}
+
+/* Popup */
+.popup {
+    display: none;
+    position: fixed;
+    top:50%;
+    left:50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0,0,0,0.95);
+    border: 2px solid #ff6ec7;
+    border-radius: 20px;
+    padding: 30px;
+    max-width: 500px;
+    color: #ffffff;
+    z-index: 10;
+    text-align: center;
+}
+
+.popup button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1em;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    background: #ff6ec7;
+    color: #fff;
+    transition: 0.3s;
+}
+
+.popup button:hover {
+    background: #ff3cc7;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 30px 20px;
+    background: rgba(0,0,0,0.5);
+}
+
+footer img {
+    width: 150px;
+    border-radius: 15px;
+    margin-top: 10px;
+}
+
+/* Neon-Effekt für Box-Text */
+.box span {
+    text-shadow: 0 0 5px #00ffe7, 0 0 10px #00ffe7;
+}
+
+/* Responsive */
+@media (max-width: 600px){
+    .box { 
+        width: 150px; 
+        height: 120px; 
+        font-size: 1em; 
+    }
+
+    header h1 {
+        font-size: 2em;
+    }
+
+    h2 {
+        font-size: 1.5em;
+    }
+
+    #about p {
+        font-size: 1em;
+    }
+
+    .personal-photo {
+        width: 120px;
+    }
+}
